@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f3f3f1;
+  --color-lime: #d6ff4f;
+  --color-ink: #0a0a0a;
+  --color-mute: #5c5c56;
+  --color-stone: #8a8a84;
+  --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: #f3f3f1;
+  color: #0a0a0a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #d6ff4f;
+  color: #0a0a0a;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    circle at 50% 42%,
+    rgba(180, 180, 176, 0.28) 0%,
+    rgba(243, 243, 241, 0) 58%
+  );
+}
+
+.polaroid {
+  position: relative;
+  background: #fff;
+  border-radius: 14px;
+  transform: rotate(var(--r, 0deg));
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 12px 28px rgba(0, 0, 0, 0.08),
+    0 28px 56px rgba(0, 0, 0, 0.06);
+}
+
+.polaroid:hover {
+  transform: rotate(var(--r, 0deg)) scale(1.045);
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.05),
+    0 18px 40px rgba(0, 0, 0, 0.12),
+    0 36px 72px rgba(0, 0, 0, 0.08);
+}
