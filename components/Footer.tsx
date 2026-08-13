@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL } from "@/lib/contact";
 import { Logo } from "./Logo";
 
 const links = [
@@ -34,10 +35,10 @@ export function Footer() {
 
         <div className="text-[14px]">
           <a
-            href="mailto:hello@benevolve.ai"
+            href={`mailto:${CONTACT_EMAIL}`}
             className="font-medium text-ink hover:underline"
           >
-            hello@benevolve.ai
+            {CONTACT_EMAIL}
           </a>
           <div className="mt-2 flex gap-4 text-mute">
             <a href="https://x.com" className="hover:text-ink">
