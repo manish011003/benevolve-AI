@@ -2,11 +2,11 @@ import { CONTACT_EMAIL } from "@/lib/contact";
 import { Logo } from "./Logo";
 
 const links = [
-  { href: "#services", label: "Services" },
-  { href: "#work", label: "Work" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#process", label: "Process" },
-  { href: "#book", label: "Book a call" },
+  { href: "/about", label: "About" },
+  { href: "/#services", label: "Services" },
+  { href: "/#work", label: "Work" },
+  { href: "/#pricing", label: "Pricing" },
+  { href: "/#book", label: "Book a call" },
 ];
 
 export function Footer() {

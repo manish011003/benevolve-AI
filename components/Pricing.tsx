@@ -106,7 +106,7 @@ export function Pricing() {
                 ))}
               </ul>
               <Button
-                href="#book"
+                href="/#book"
                 variant={tier.featured ? "lime" : "black"}
                 className="self-start"
               >

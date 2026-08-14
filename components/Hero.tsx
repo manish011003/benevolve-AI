@@ -111,10 +111,10 @@ export function Hero() {
         </p>
 
         <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
-          <Button href="#book" variant="lime">
+          <Button href="/#book" variant="lime">
             Book a Call
           </Button>
-          <Button href="#work" variant="black">
+          <Button href="/#work" variant="black">
             View Work
           </Button>
         </div>
